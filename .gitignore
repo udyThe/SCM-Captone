@@ -1,0 +1,29 @@
+# Temporary cleanup scripts
+cleanup.js
+cleanup2.js
+fulldrop.js
+hardcleanup.js
+nuke.js
+
+# Documentation templates
+planandfeatures.txt
+QUICKSTART.md
+STARTUP.md
+TESTING.md
+FEATURES.md
+IMPLEMENTATION.md
+
+# Document files
+*.docx
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

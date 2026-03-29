@@ -1,0 +1,158 @@
+.blockchain-viewer {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.viewer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #eee;
+}
+
+.viewer-header h2 {
+  margin: 0;
+  color: #2196f3;
+}
+
+.btn-refresh {
+  padding: 8px 16px;
+  background-color: #2196f3;
+  color: white;
+  font-size: 14px;
+}
+
+.btn-refresh:hover:not(:disabled) {
+  background-color: #1976d2;
+}
+
+.chain-display {
+  position: relative;
+}
+
+.block {
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 30px;
+  transition: all 0.3s;
+}
+
+.block.valid {
+  border-color: #4caf50;
+  box-shadow: 0 0 10px rgba(76, 175, 80, 0.1);
+}
+
+.block.invalid {
+  border-color: #f44336;
+  box-shadow: 0 0 10px rgba(244, 67, 54, 0.2);
+  background-color: #fff5f5;
+}
+
+.block-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.block-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.validity-badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+}
+
+.validity-badge.valid {
+  background-color: #4caf50;
+}
+
+.validity-badge.invalid {
+  background-color: #f44336;
+}
+
+.block-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.block-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.field-label {
+  font-weight: 600;
+  color: #666;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+code {
+  background-color: #f5f5f5;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  word-break: break-all;
+  color: #333;
+}
+
+code.hash {
+  color: #2196f3;
+  font-weight: bold;
+}
+
+pre {
+  background-color: #f5f5f5;
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  overflow-x: auto;
+  margin: 0;
+}
+
+.block-link {
+  position: relative;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.link-arrow {
+  font-size: 20px;
+  color: #2196f3;
+}
+
+@media (max-width: 768px) {
+  .block {
+    padding: 15px;
+  }
+
+  .block-header {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  code {
+    font-size: 11px;
+  }
+}
